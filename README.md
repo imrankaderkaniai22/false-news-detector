@@ -4,6 +4,8 @@ Paste an English news article. A small neural network says whether it is **writt
 
 It checks writing style, not facts. Always check the source.
 
+**Try it online:** https://imran-news-detector.streamlit.app/ (it may take a minute to wake up)
+
 ## Run it
 
 ```
